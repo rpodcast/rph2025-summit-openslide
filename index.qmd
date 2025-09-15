@@ -1,0 +1,29 @@
+---
+format:
+  revealjs:
+    transition: fade
+    background-transition: fade
+countdown:
+  font_size: "8rem"
+---
+
+## R/Pharma Summit is Starting Soon! {background-image=assets/img/rph_background.png background-size='cover' background-opacity="0.2"}
+
+<br>
+<br>
+
+### Get comfortable and enjoy some tunes powered by OverClocked Remix
+
+[ocremix.org](https://ocremix.org)
+
+{{< countdown "15:00" >}}
+
+## But First ...
+
+A few words from a special guest
+
+![](assets/img/Hank_Hill.png)
+
+::: {.notes}
+Fair use, https://en.wikipedia.org/w/index.php?curid=17004022
+:::

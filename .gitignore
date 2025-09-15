@@ -1,0 +1,9 @@
+# quarto files
+/.quarto/
+/_site/
+index.html
+index_files/
+
+# nix files
+result
+
